@@ -1,0 +1,334 @@
+[
+  {
+    "width": 1440,
+    "path": "",
+    "status": 200,
+    "title": "Spike Recorder",
+    "images": [
+      {
+        "src": "/assets/images/01-start-d280c6d0d4e3119fca52e9928d0f0b71.png",
+        "ok": true,
+        "alt": "Spike Recorder start screen with SpikerBox and Measure at the upper left, File and Record at the upper right, and Signal, Spike, Events, and Spectrum along the bottom."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "connection-methods/",
+    "status": 200,
+    "title": "Connect a SpikerBox",
+    "images": [
+      {
+        "src": "/assets/images/09-spikerbox-menu-51ed926b61421a6c5c16f18ad4842e00.png",
+        "ok": true,
+        "alt": "The SpikerBox menu expanded, showing Connect, Channels, Events, and Settings."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "controls/",
+    "status": 200,
+    "title": "Know the screen",
+    "images": [
+      {
+        "src": "/assets/images/02-review-recording-4bff64680fba3b46943f43ee2de9faef.png",
+        "ok": true,
+        "alt": "An EEG recording open in Signal, with the selected green channel, amplitude and time scales, and a full-width playback bar."
+      },
+      {
+        "src": "/assets/images/08-tablet-web-d679ecaad5090a80ff2ad5ec21bbb7b1.png",
+        "ok": true,
+        "alt": "The EEG recording in a tablet-sized web viewport, with the same workspace tabs and playback controls."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "record-and-save/",
+    "status": 200,
+    "title": "Record and save",
+    "images": [],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "open-and-review/",
+    "status": 200,
+    "title": "Open and review a recording",
+    "images": [
+      {
+        "src": "/assets/images/02-review-recording-4bff64680fba3b46943f43ee2de9faef.png",
+        "ok": true,
+        "alt": "A saved EEG recording paused in Signal, with position slider and Play button."
+      },
+      {
+        "src": "/assets/images/03-measure-493caa4a7df43fd0b07b84e2b942e48c.png",
+        "ok": true,
+        "alt": "EEG interval measurement with a blue Measure button, two boundary lines, top bracket grips, duration, and RMS readout."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "channels-and-settings/",
+    "status": 200,
+    "title": "Channels and settings",
+    "images": [
+      {
+        "src": "/assets/images/10-channel-types-cae7e0af64cc895f1190a2ecee74b8f6.png",
+        "ok": true,
+        "alt": "The channel-type chooser open beside the EEG trace."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "detect/",
+    "status": 200,
+    "title": "Select and inspect spikes",
+    "images": [
+      {
+        "src": "/assets/images/04-detect-8f2be12e58ff991c31cad4d6fcbd5d0a.png",
+        "ok": true,
+        "alt": "Neuron recording in the spike editor, with two amplitude boundaries, detected-spike marks, color dot, red trash button, and Done."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "events/",
+    "status": 200,
+    "title": "Events and averages",
+    "images": [
+      {
+        "src": "/assets/images/06-event-and-save-05ccadfce93c328dada6aca892b4d181.png",
+        "ok": true,
+        "alt": "An event marker on a saved EEG recording, with the Save disk visible."
+      },
+      {
+        "src": "/assets/images/07-events-analysis-8a1c860a91a25d93ccbf0bdda3b316b3.png",
+        "ok": true,
+        "alt": "Events workspace showing an average aligned to an event added to the EEG example."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "spectrum/",
+    "status": 200,
+    "title": "Explore Spectrum",
+    "images": [
+      {
+        "src": "/assets/images/05-spectrum-82b3a0a095a712485357bb78a2c3d58b.png",
+        "ok": true,
+        "alt": "EEG waveform above a spectrogram with frequency labels and a playback bar."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "files-and-sharing/",
+    "status": 200,
+    "title": "Files and sharing",
+    "images": [],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "troubleshooting/",
+    "status": 200,
+    "title": "Troubleshooting",
+    "images": [],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "",
+    "status": 200,
+    "title": "Spike Recorder",
+    "images": [
+      {
+        "src": "/assets/images/01-start-d280c6d0d4e3119fca52e9928d0f0b71.png",
+        "ok": true,
+        "alt": "Spike Recorder start screen with SpikerBox and Measure at the upper left, File and Record at the upper right, and Signal, Spike, Events, and Spectrum along the bottom."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "connection-methods/",
+    "status": 200,
+    "title": "Connect a SpikerBox",
+    "images": [
+      {
+        "src": "/assets/images/09-spikerbox-menu-51ed926b61421a6c5c16f18ad4842e00.png",
+        "ok": true,
+        "alt": "The SpikerBox menu expanded, showing Connect, Channels, Events, and Settings."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "controls/",
+    "status": 200,
+    "title": "Know the screen",
+    "images": [
+      {
+        "src": "/assets/images/02-review-recording-4bff64680fba3b46943f43ee2de9faef.png",
+        "ok": true,
+        "alt": "An EEG recording open in Signal, with the selected green channel, amplitude and time scales, and a full-width playback bar."
+      },
+      {
+        "src": "/assets/images/08-tablet-web-d679ecaad5090a80ff2ad5ec21bbb7b1.png",
+        "ok": true,
+        "alt": "The EEG recording in a tablet-sized web viewport, with the same workspace tabs and playback controls."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "record-and-save/",
+    "status": 200,
+    "title": "Record and save",
+    "images": [],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "open-and-review/",
+    "status": 200,
+    "title": "Open and review a recording",
+    "images": [
+      {
+        "src": "/assets/images/02-review-recording-4bff64680fba3b46943f43ee2de9faef.png",
+        "ok": true,
+        "alt": "A saved EEG recording paused in Signal, with position slider and Play button."
+      },
+      {
+        "src": "/assets/images/03-measure-493caa4a7df43fd0b07b84e2b942e48c.png",
+        "ok": true,
+        "alt": "EEG interval measurement with a blue Measure button, two boundary lines, top bracket grips, duration, and RMS readout."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "channels-and-settings/",
+    "status": 200,
+    "title": "Channels and settings",
+    "images": [
+      {
+        "src": "/assets/images/10-channel-types-cae7e0af64cc895f1190a2ecee74b8f6.png",
+        "ok": true,
+        "alt": "The channel-type chooser open beside the EEG trace."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "detect/",
+    "status": 200,
+    "title": "Select and inspect spikes",
+    "images": [
+      {
+        "src": "/assets/images/04-detect-8f2be12e58ff991c31cad4d6fcbd5d0a.png",
+        "ok": true,
+        "alt": "Neuron recording in the spike editor, with two amplitude boundaries, detected-spike marks, color dot, red trash button, and Done."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "events/",
+    "status": 200,
+    "title": "Events and averages",
+    "images": [
+      {
+        "src": "/assets/images/06-event-and-save-05ccadfce93c328dada6aca892b4d181.png",
+        "ok": true,
+        "alt": "An event marker on a saved EEG recording, with the Save disk visible."
+      },
+      {
+        "src": "/assets/images/07-events-analysis-8a1c860a91a25d93ccbf0bdda3b316b3.png",
+        "ok": true,
+        "alt": "Events workspace showing an average aligned to an event added to the EEG example."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "spectrum/",
+    "status": 200,
+    "title": "Explore Spectrum",
+    "images": [
+      {
+        "src": "/assets/images/05-spectrum-82b3a0a095a712485357bb78a2c3d58b.png",
+        "ok": true,
+        "alt": "EEG waveform above a spectrogram with frequency labels and a playback bar."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "files-and-sharing/",
+    "status": 200,
+    "title": "Files and sharing",
+    "images": [],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "troubleshooting/",
+    "status": 200,
+    "title": "Troubleshooting",
+    "images": [],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "errors": []
+  }
+]

@@ -7,18 +7,22 @@ sidebar_position: 9
 
 # Explore Spectrum
 
-The **Spectrum** tab shows the waveform above a spectrogram. A spectrogram shows how the signal's frequency content changes with time. Color represents the strength of that frequency content.
+**Spectrum** shows the selected channel's waveform above a spectrogram. Time runs horizontally; frequency runs vertically. Color shows the strength of frequency content.
 
 1. Open a recording or connect a SpikerBox.
-2. Select **Spectrum** at the bottom.
-3. If more than one channel is available, choose the channel with the channel control.
-4. Play the recording or watch the live signal. Compare a change in the waveform with the frequency pattern below it.
-5. Pause playback to inspect a section, or move to another time in the recording.
+2. Select the channel you want to examine and choose **Spectrum**.
+3. Play the recording or watch the live signal. Compare waveform changes with the frequency pattern below.
+4. Pause to inspect a section. Use the file position slider or drag the paused data to move through the recording.
+5. Drag the horizontal divider to give the trace or spectrogram more room.
 
-![Spectrum workspace with a waveform in the upper part of the screen and a blue and green spectrogram below.](./images/05-spectrum.png)
+![EEG waveform above a spectrogram with frequency labels and a playback bar.](./images/05-spectrum.png)
 
-*The sample recording in Spectrum. The upper waveform and lower spectrogram are two views of the selected signal.*
+*The EEG example from BYB's alpha-wave recordings. The waveform and spectrogram show the same selected channel.*
 
-Read the axes and scales when comparing intervals. A persistent frequency band may come from the biological signal, electrical interference, or the recording setup; use the experiment and device setup to interpret it.
+## Measure frequency content
 
-To measure a time interval on the waveform, return to [Signal and Measure](./open-and-review.md#measure-an-interval).
+Pause, turn on **Measure**, and drag to choose an interval. Adjust its top grips as needed. Spectrum reports average power in **Theta (4–8 Hz)**, **Alpha (8–13 Hz)**, and **Beta (13–30 Hz)** for every channel that is turned on. The table uses squared-voltage units such as **µV²**; the interval length appears under the bracket at the top. The spectrogram follows the selected channel, while the measurement table includes all enabled channels. Tap the readout tile to copy the results.
+
+Move another section under the same measurement window to compare equal durations. Keep the channel, filter settings, and display scale consistent.
+
+A persistent band can come from the biological signal, mains interference, or the recording setup. An alpha-band pattern alone does not establish whether someone's eyes were open or closed; use recorded event marks and experimental notes. Color alone is not a calibrated measurement. The power readout also depends on source calibration; this example WAV lacks calibration, so its displayed physical units are illustrative.

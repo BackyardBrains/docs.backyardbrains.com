@@ -1,0 +1,100 @@
+{
+  "date_utc": "2026-12-01T18:05:32.126126+00:00",
+  "source_commit": "9fd029c30ddde05f345f873e3aa7976345206c1e",
+  "opus_models": {
+    "final-a": "claude-opus-5-5",
+    "final-b": "claude-opus-5-5",
+    "final-c": "claude-opus-5-5",
+    "recheck": "claude-opus-5-5"
+  },
+  "all_pages_approved": true,
+  "pages": [
+    {
+      "path": "spike-recorder-docs/index.md",
+      "sha256": "4d4d1a82b649786958b167d9d8b30dc4e425a4eac800a5b9cff13e65bd5dcd72",
+      "verdict": "APPROVE",
+      "review": "opus-final-a.md"
+    },
+    {
+      "path": "spike-recorder-docs/controls.md",
+      "sha256": "1742617364a34ca0a84606c128b6daa34e0f3e64f9365cf8a0474668f27aa7cc",
+      "verdict": "APPROVE",
+      "review": "opus-final-a.md"
+    },
+    {
+      "path": "spike-recorder-docs/channels-and-settings.md",
+      "sha256": "d1650704661f46d503174b1c36f8151cf731acdafed4afcaeea0a095051f7761",
+      "verdict": "APPROVE",
+      "review": "opus-final-a.md"
+    },
+    {
+      "path": "spike-recorder-docs/open-and-review.md",
+      "sha256": "4aefa51d623e92c55fa004951435ab7bcb55374fb76e705c7a80460d2956fc2b",
+      "verdict": "APPROVE",
+      "review": "opus-final-a.md"
+    },
+    {
+      "path": "spike-recorder-docs/events.md",
+      "sha256": "cc477e88a17a09c0500bd14694ae1a9134b30ccc1bea85fbed9a8b66f8fc5686",
+      "verdict": "APPROVE",
+      "review": "opus-final-b.md"
+    },
+    {
+      "path": "spike-recorder-docs/detect.md",
+      "sha256": "82c278d4be256e9ec9d7b93df276ee60a8cf5b3098ab6fc976a8551065d0adc0",
+      "verdict": "APPROVE",
+      "review": "opus-recheck.md"
+    },
+    {
+      "path": "spike-recorder-docs/spectrum.md",
+      "sha256": "445030e48e1511892a5e9383dd558c698ea507d1287132dc8cb85c063047ed47",
+      "verdict": "APPROVE",
+      "review": "opus-recheck.md"
+    },
+    {
+      "path": "spike-recorder-docs/record-and-save.md",
+      "sha256": "d876012b85c24856684a5177c0c8358a70090a272f1e5b4d3e72ed6d7e10827b",
+      "verdict": "APPROVE",
+      "review": "opus-final-c.md"
+    },
+    {
+      "path": "spike-recorder-docs/files-and-sharing.md",
+      "sha256": "cba5665135467fc7bef115342699d3ab92fb78a8f64afca08cc4363056c4df43",
+      "verdict": "APPROVE",
+      "review": "opus-final-c.md"
+    },
+    {
+      "path": "spike-recorder-docs/connection-methods/index.md",
+      "sha256": "943d9dcba7c8a0816489faf1fb30ef6d050271864a046b6699157a78e03cfac3",
+      "verdict": "APPROVE",
+      "review": "opus-final-c.md"
+    },
+    {
+      "path": "spike-recorder-docs/troubleshooting/index.md",
+      "sha256": "a0f15837730c7476e456722ac7b2b6a9d55df7df3c8175d703bb6499a7913b19",
+      "verdict": "APPROVE",
+      "review": "opus-final-c.md"
+    }
+  ],
+  "checks": {
+    "production_build_exit": 0,
+    "internal_links": 641,
+    "browser_page_checks": 22,
+    "final_changed_page_checks": 4,
+    "browser_widths": [
+      1440,
+      390
+    ],
+    "source_check": "Record: 2026-12-01-web-4.1.6; comparisons: 42\nAll tracked hashes and supplied metadata match. Still review untracked changes and test the released workflows.\n"
+  },
+  "review_sequence": "final-b identified Spectrum wording and capture issues. recheck supersedes that Spectrum verdict and validates the final Spike icon descriptions. Other approved pages were unchanged.",
+  "limitations": [
+    "Browser playback and analysis exercised; hardware connection/recording and native mobile workflows source-checked only.",
+    "Original WAVs are uncalibrated; displayed voltages are not verified physical measurements.",
+    "Screenshots use latest test web4.1.6. Public web4.1.5 has earlier channel chooser. No app release."
+  ],
+  "watson_source_capture_ids": [
+    113418,
+    110959
+  ]
+}

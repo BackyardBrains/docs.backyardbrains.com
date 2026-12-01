@@ -5,35 +5,37 @@ title: Start here
 sidebar_position: 1
 ---
 
-# Spike Recorder 4.0
+# Spike Recorder
 
-Spike Recorder turns the signals from your SpikerBox into a moving graph. Use it to watch an experiment, record it, then reopen the recording to measure signals and explore spikes and frequency content.
+Spike Recorder turns signals from your SpikerBox into a moving graph. Watch an experiment, record it, then reopen the recording to measure signals, select spikes, and explore frequency content.
 
-This is the **Current** guide for the new app. Use **Classic** above for the older Spike Recorder. The main controls are shared across computers, phones, tablets, and the web; device permission prompts and file windows depend on your operating system.
+This is the **Current** guide. Use **Classic** above for the older app. The four workspaces are **Signal**, **Spike**, **Events**, and **Spectrum**.
 
 ## Make your first recording
 
 1. **Open Spike Recorder.** Get the app or launch the browser version from [Spike Recorder](https://spikerecorder.backyardbrains.com/).
-2. **Connect your SpikerBox.** Follow your [device's setup instructions](/#choose-your-device), connect its data cable, then use **SpikerBox → Connect** if it has not connected automatically. In a browser, select the device and allow access when prompted.
-3. **Check the signal.** Choose **Signal** at the bottom. A moving trace shows incoming data. Open **SpikerBox → Channels** to check which channels are on.
-4. **Press Record** at the upper right. It changes to **Stop**, and the recording clock runs.
-5. **Press Stop** when you finish. Complete any save prompt and wait for saving to finish.
-6. **Press File** (the folder) and open the saved recording. Use **Play/Pause** and the position slider to review it.
+2. **Connect your SpikerBox.** Follow your [device's setup instructions](/#choose-your-device). In the browser, use **SpikerBox → Connect**, select the device, and allow access. Native connection options depend on your device and operating system.
+3. **Check the signal.** Choose **Signal**. Open **SpikerBox → Channels** to enable the channels you need and select their signal types.
+4. **Press Record** at the upper right. It changes to **Stop** in the same place. A red screen border and recording clock show that recording is active.
+5. **Press Stop.** Complete any save prompt and wait for saving to finish.
+6. **Press File** (the folder) and reopen the saved recording. Use Play/Pause and the position slider to review it.
 
 :::tip Watching and recording are different
-A moving live trace does not mean a file is being recorded. Look for **Stop and the recording clock**. See [Record and save](./record-and-save.md) for the complete workflow.
+A moving live trace does not mean a file is being recorded. Look for **Stop, the red border, and the recording clock**. See [Record and save](./record-and-save.md).
 :::
 
-![Spike Recorder start screen, with SpikerBox and Measure at the upper left, File and Record at the upper right, and four workspace tabs below.](./images/01-start.png)
+![Spike Recorder start screen with SpikerBox and Measure at the upper left, File and Record at the upper right, and Signal, Spike, Events, and Spectrum along the bottom.](./images/01-start.png)
 
-*Start screen in the web app. Connect a SpikerBox for live signals, or use File to explore an existing recording.*
+*Connect a SpikerBox for live signals, or use File to explore an existing recording.*
 
 ## Choose your next step
 
 - [Connect a SpikerBox](./connection-methods/index.md), including Chromebook USB permission.
-- [Learn the controls](./controls.md) and the four workspaces.
+- [Learn the controls](./controls.md).
 - [Record and save](./record-and-save.md), then [open and review](./open-and-review.md).
-- [Set up channels](./channels-and-settings.md), [detect spikes](./detect.md), [mark events](./events.md), or [explore Spectrum](./spectrum.md).
+- [Set up channels](./channels-and-settings.md), [select spikes](./detect.md), [mark events](./events.md), or [explore Spectrum](./spectrum.md).
 - [Find and share files](./files-and-sharing.md), or [solve a problem](./troubleshooting/index.md).
 
-The screenshots in this guide show the actual 4.0 web app. Tablet-sized screenshots show the responsive web layout; your operating system's file picker and permission dialogs will look different.
+The screenshots show the latest web test build, **4.1.6**, using real EEG and neuron recordings. The public web app is **4.1.5**; its channel-type chooser has an earlier layout. Tablet-sized pictures show the web layout, not the native iPad app. System file windows and permission prompts vary by platform.
+
+The example WAV files do not include physical calibration. Their displayed voltage scales illustrate the app controls; do not treat them as verified biological voltages.

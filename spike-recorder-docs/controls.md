@@ -7,42 +7,49 @@ sidebar_position: 3
 
 # Know the screen
 
-Most of the screen is the waveform: time runs horizontally, and signal amplitude runs vertically. The controls stay around its edges so you can change views without losing your place.
+Most of the screen is the waveform: time runs horizontally and signal amplitude runs vertically. The controls stay around its edges so you can change views without losing your place.
 
-![An open recording in Signal, showing the green waveform, top controls, amplitude and time scales, playback slider, Play button, and workspace tabs.](./images/02-review-recording.png)
+![An EEG recording open in Signal, with the selected green channel, amplitude and time scales, and a full-width playback bar.](./images/02-review-recording.png)
 
-*Signal view with a saved recording paused near 7 seconds. The screenshot shows a 0.5 mV amplitude scale and a 0.5 s time scale.*
+*One channel of the EEG example. The other two channels are hidden for this view, not deleted.*
 
 ## Main controls
 
 | Control | What it does |
 | --- | --- |
-| **SpikerBox**, upper left | Opens the menu for **Connect**, **Channels**, **Events**, and **Settings**. |
-| **Measure**, tape-measure icon | Turns interval measurement on or off in a supported view. In Signal, drag across the trace to measure a section. |
-| **File**, folder at upper right | Opens the recording chooser. The chooser is supplied by the browser or desktop OS, or is the app's recordings list on a phone/tablet. |
-| **Record / Stop**, upper right | Starts recording a connected SpikerBox; Stop ends the recording and starts saving it. |
-| **Save**, disk beside File | Appears when an opened recording has unsaved edits, such as event marks. Saves those edits. |
-| **Play / Pause**, bottom center | Plays or pauses an open recording. With a live device, pauses or resumes the live display/acquisition. It is unavailable while recording. |
-| **Position slider**, above playback controls | Moves to another time in an opened recording. |
-| **Amplitude and time scales** | Change how much signal height and time are visible. Read the displayed units when comparing traces. |
+| **SpikerBox**, upper left | Opens Settings and, once a device is connected or a file is open, Channels and Events. Connect is available outside the native iOS app; it reads Device when connected. |
+| **Measure**, tape-measure icon | Turns measurement on or off. The button turns blue while active. Draw an interval, then adjust its top grips. |
+| **File**, folder at upper right | Opens the system file chooser on desktop/web or the recordings list on mobile. |
+| **Record / Stop**, upper right | Starts recording a connected device; Stop finishes it and starts saving. The button stays in the same place. |
+| **Save**, disk beside File | Appears when an opened recording has unsaved changes. |
+| **Play / Pause**, in the playback bar | Plays or pauses an open file. The playback bar is absent on Events. |
+| **Pause / GO LIVE**, coral button left of File | Pauses the live trace; GO LIVE returns to the newest signal. Hidden on Events and during recording. |
+| **Position slider** | Moves through an opened recording. The bar shows current time and total duration. |
+| **Close recording**, × at the right of the playback bar | Closes the file immediately and discards unsaved edits without a prompt. The previously connected board reconnects if available. |
+| **Channel handle**, colored grip at the left of a trace | Selects or moves a channel. Tap it, then its signal-type label, to change signal type. |
+| **Amplitude and time controls**, + / − | Change the visible signal height and time span. Read the units when comparing signals. |
 
-While recording, several tools and menus are hidden or unavailable. Finish with **Stop** before changing the recording setup or opening a file.
+While recording, Measure, File, Save, and Pause are hidden, and the SpikerBox menu is unavailable. You can still switch workspaces.
+
+The paperclip beside a file’s playback bar opens experiment photos when the recording contains them.
+
+With a paused trace, drag sideways to inspect another time. Drag a channel vertically to reposition it. On touch screens, pinch horizontally to change the time scale or vertically to change amplitude. The scale controls are also available without gestures.
 
 ## Four workspaces
 
 | Tab | Use it for |
 | --- | --- |
-| **Signal** | Watching the trace, playing a recording, and measuring a time interval. |
-| **Detect** | Setting a threshold or amplitude band to select spikes. |
-| **Events** | Comparing the average waveform around selected spikes or event marks. |
-| **Spectrum** | Viewing how the signal's frequency content changes over time. |
+| **Signal** | Viewing a trace, marking events, and measuring intervals. |
+| **Spike** | Viewing threshold-aligned waveforms and selecting spike trains with amplitude bands. |
+| **Events** | Comparing averages aligned to marked events. |
+| **Spectrum** | Viewing a spectrogram and measuring frequency-band content. |
 
-The **Events tab** is the analysis workspace. **SpikerBox → Events** is the menu for adding and editing event labels.
+**SpikerBox → Events** edits event labels. The **Events tab** displays analysis. The **Spike** tab was called **Detect** in earlier versions.
 
 ## On a smaller screen
 
-The app rearranges and compacts controls to fit the available space. The workflow and tab names remain the same. If a panel covers the trace, close that panel to return to the waveform.
+The controls rearrange to fit. Close an open panel to return to the trace.
 
-![Tablet-sized web layout with the waveform above the playback controls and the same four tabs along the bottom.](./images/08-tablet-web.png)
+![The EEG recording in a tablet-sized web viewport, with the same workspace tabs and playback controls.](./images/08-tablet-web.png)
 
-*The same web app at a tablet-sized viewport; this is not a screenshot of the native iPad app.*
+*Tablet-sized web view; native file and permission windows may differ.*

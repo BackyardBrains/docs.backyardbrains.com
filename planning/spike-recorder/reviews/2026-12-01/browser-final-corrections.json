@@ -1,0 +1,70 @@
+[
+  {
+    "width": 1440,
+    "path": "detect/",
+    "status": 200,
+    "title": "Select and inspect spikes",
+    "images": [
+      {
+        "src": "/assets/images/04-detect-8f2be12e58ff991c31cad4d6fcbd5d0a.png",
+        "ok": true,
+        "alt": "Neuron recording in the spike editor, with two amplitude boundaries, detected-spike marks, color dot, red trash button, and Done."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "path": "spectrum/",
+    "status": 200,
+    "title": "Explore Spectrum",
+    "images": [
+      {
+        "src": "/assets/images/05-spectrum-d12768b09fdf849939b7f1c34d1790ad.png",
+        "ok": true,
+        "alt": "EEG waveform above a spectrogram with frequency labels and a playback bar."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 1440,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "path": "detect/",
+    "status": 200,
+    "title": "Select and inspect spikes",
+    "images": [
+      {
+        "src": "/assets/images/04-detect-8f2be12e58ff991c31cad4d6fcbd5d0a.png",
+        "ok": true,
+        "alt": "Neuron recording in the spike editor, with two amplitude boundaries, detected-spike marks, color dot, red trash button, and Done."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "path": "spectrum/",
+    "status": 200,
+    "title": "Explore Spectrum",
+    "images": [
+      {
+        "src": "/assets/images/05-spectrum-d12768b09fdf849939b7f1c34d1790ad.png",
+        "ok": true,
+        "alt": "EEG waveform above a spectrogram with frequency labels and a playback bar."
+      }
+    ],
+    "overflow": false,
+    "classic": true
+  },
+  {
+    "width": 390,
+    "errors": []
+  }
+]

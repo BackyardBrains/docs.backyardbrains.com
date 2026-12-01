@@ -15,7 +15,7 @@ sidebar_position: 4
 
 ## Start
 
-Press **Record** at the upper right. The button changes to **Stop**, and the recording clock shows the elapsed recording time.
+Press **Record** at the upper right. The button changes to **Stop** without moving. A red border surrounds the screen, and a red clock beside Stop shows elapsed recording time.
 
 If you see **“Connect a SpikerBox to record,”** the app has no live device to record. Connect the device first; opening an existing file does not provide a live recording source.
 
@@ -32,7 +32,7 @@ Starting a recording resumes a paused live signal. During recording, Play/Pause 
 New recordings use **`.nwb`** files. Give exported or copied files meaningful names, such as the experiment and date.
 
 :::important Finish the save step
-Canceling a browser save dialog does not save a file. A save error also means the file is not safely stored. Keep the app open while saving, check the destination, and confirm the recording by reopening it before closing the session.
+In the browser, canceling the save dialog after Stop leaves the **new recording unsaved**, with no later save action in the app. Finish the dialog and keep the app open while saving. A “Recording not saved” error means no successful save has been confirmed. Check the destination and reopen the file before closing the session.
 :::
 
 ## Pause versus Stop
@@ -43,6 +43,6 @@ Canceling a browser save dialog does not save a file. A save error also means th
 
 ## Save changes to an existing recording
 
-After opening a file, marking events or changing saved analysis information can make a disk-shaped **Save** button appear beside File. Use that button to save your edits. See [Files and sharing](./files-and-sharing.md#save-edits-or-keep-a-copy) before replacing a file.
+After opening a file, marking events, editing spike selections, or changing saved analysis information can make a disk-shaped **Save** button appear beside File. Use that button to save your edits. Closing with × or switching sources discards unsaved edits without asking. See [Files and sharing](./files-and-sharing.md#save-edits-or-keep-a-copy) before replacing a file.
 
 Next: [Open and review your recording](./open-and-review.md).

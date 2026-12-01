@@ -7,33 +7,32 @@ sidebar_position: 8
 
 # Events and averages
 
-Event marks identify moments such as a stimulus, a movement, or the start of a trial. They give you a reference time for comparing the signal before and after something happened.
+Event marks identify moments such as a stimulus, a movement, or the start of a trial. They provide reference times for comparing the signal before and after something happened.
 
 ## Add a mark
 
-With a device connected or recording open, press a number key such as **1** to place that event at the current signal/playback time. In the sample below, pressing 1 added an **Event 1** marker.
+With a device connected or a file open, press a number key from **1–9** to place that event. For live data, the mark goes on the newest sample. With a file, it goes at the current play position whether playing or paused. For precise placement, pause and move to the time you want to label.
 
-For touch controls or named events, open **SpikerBox → Events**. Add or edit an event label there. Adding or editing a label makes the event-marking control available on Signal and Spectrum; use it to choose and place a mark. You can also configure labels before a recording.
+For named events, open **SpikerBox → Events**. Use **New event** to add a label, and edit the names and colors to fit your experiment. The on-screen event controls let you place marks without a keyboard. Use Signal for this workflow; the on-screen event button also appears in live Spectrum. Number keys work across the workspaces.
 
-The menu manages event labels. The **Events tab** at the bottom displays analysis.
+![An event marker on a saved EEG recording, with the Save disk visible.](./images/06-event-and-save.png)
 
-![Signal view with an Event 1 marker, selected spikes, and a disk-shaped Save button beside File.](./images/06-event-and-save.png)
-
-*An event added to an opened recording. The Save disk shows that edits still need saving.*
+*This event was added while preparing the example. The Save disk indicates unsaved changes.*
 
 ## Keep your marks
 
-For an active recording, marks within the recorded interval are included when you Stop and save. For edits to an opened recording, press the **Save** disk and finish the save step. Merely seeing a marker on screen does not mean it has been written to the file.
+During recording, marks within the recorded interval are included when you Stop and save. For an opened file, press **Save** and complete the save step. A visible marker alone does not prove it was written to the file. Closing with × or switching sources discards unsaved marks without asking.
 
 ## Compare waveforms in Events
 
-1. [Select spikes in Detect](./detect.md) or add event marks.
-2. Open the **Events** tab.
-3. Choose an available spike train or event entry from the list.
-4. Inspect the average waveform around those times. The standard-deviation display shows how much the contributing waveforms vary.
+1. Add event marks at the moments you want to compare, or open a recording that contains them.
+2. Select **Events** at the bottom.
+3. Press an event entry to show or hide its average. On a narrow phone screen, use the information button to open the list.
+4. Compare the waveforms around the event time. Use the **SD** control to show or hide standard deviation, which describes variation among the contributing waveforms.
+5. Use **Copy** in the events list to copy the graph as a picture. Adjust time and amplitude to inspect the response; use Measure for an interval within the average.
 
-![Events workspace showing a green average waveform with shaded variation, and a list containing CH 1 (38) and event 1 (0).](./images/07-events-analysis.png)
+![Events workspace showing an average aligned to an event added to the EEG example.](./images/07-events-analysis.png)
 
-*An average from selected CH 1 spikes in the sample recording. The counts and waveform depend on the recording and detection settings.*
+*An illustration of event alignment, not evidence of a repeatable response. A useful experimental average needs repeated, consistently timed trials.*
 
-An empty entry or a count of zero has no contributing waveforms to average. Check that the intended channel is enabled, that spikes or marks exist, and that you selected the correct entry.
+Events lists averages around **event marks only**; spike trains selected in Spike do not appear here. Only entries with contributing waveforms are listed. If you see “No events yet,” add marks. “Not enough signal around these events for an average” means the marks lack surrounding samples; choose times farther from the recording’s edges. Check that the intended channel is enabled and its event entry is selected. To select neuronal spikes by amplitude, use [Spike](./detect.md).

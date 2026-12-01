@@ -1,0 +1,260 @@
+{
+  "record_id": "2026-12-01-web-4.1.6",
+  "reviewed_source": {
+    "repository": "https://github.com/BackyardBrains/SpikeRecorder",
+    "commit": "9fd029c30ddde05f345f873e3aa7976345206c1e",
+    "files": [
+      {
+        "path": "apps/spikerecorder/lib/classroom_readouts.dart",
+        "sha256": "306360821d4952a20bc60d69f317559859f59949d068f62ed079a858956947d4",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/acquisition/save_destination_io.dart",
+        "sha256": "b67ab11c6630817cae1fa06b0d6f681f7ebe5c5bab266046ec9bc76ddc5cc567",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/acquisition/save_destination_web.dart",
+        "sha256": "6078ae9723995aca89d0e1967cee8754f5071f9829cdce7b6fab3d31c892e5b1",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/main.dart",
+        "sha256": "711c487d5460082417a56d513bed10c77377a46b1f69974cf43f4dc5bcb51842",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/spike_editor_dialog.dart",
+        "sha256": "9163551068139aee8d5070a4bc74e47f2b3d8937c9edc06fdd57cdb042e75ca4",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/events_workspace.dart",
+        "sha256": "c7cf905934573c495b34b9cb4ce3936446b3b3325aa67fe5bb7d58f602389760",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/recording_view/recordings_list_dialog.dart",
+        "sha256": "4ac64e0f4570f8a699dc8cc14347f757158dc640b7250fc97d0e661e7d3fc7de",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/recording_view/recording_share.dart",
+        "sha256": "d9921f5b0a6da0cd1fc1ca91817387d678361c3b95d7c56c35757c29611229eb",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "apps/spikerecorder/lib/acquisition/recording_controller.dart",
+        "sha256": "cf5b5896d6729d592cb9a6373f38f0debfb2511510a734d9c94608174601869d",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/shell/workspace.dart",
+        "sha256": "0777933156fcf80ed794a9639287d1e03f7f30d2b9bad4780dce1e637b9536a2",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/shell/shell_top_bar.dart",
+        "sha256": "a546facf7993a27466ddedb4480abe2e1adcb6f67bfa0b52f3a6efe2b2259189",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/shell/configure_channels_card.dart",
+        "sha256": "e040bbcf376018b5a84e013f809119dc4b21db0016ac2f825e864d02526dea96",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/shell/settings_panel.dart",
+        "sha256": "9d934e22e519730edfff2de0c725520c26a025e24c7303fc6d7ec493c9d9c85b",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/shell/recordings_chooser_card.dart",
+        "sha256": "692fe92ad0c273d07104ce9a501ba268f8cdc1f30495220b7844bb263ed70890",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/trace/channel_type_tag.dart",
+        "sha256": "158d3a992cba93e758f1bd749f3a395233e2845899bc9d3b0bdb75131d841ec0",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/tools/measure/measure_overlay.dart",
+        "sha256": "c4d85b770370b5220ca6baabad62e01150d8123992fa2326444e2f5212140412",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_ui/lib/src/tools/measure/measure_readout_card.dart",
+        "sha256": "f848429128d601e4de11b52929e3033c49277d6c4bd82dd90c07fa77c40eb685",
+        "topics": [
+          "Current guide"
+        ]
+      },
+      {
+        "path": "packages/sr_io/lib/src/wav_recording.dart",
+        "sha256": "4dd17b01101e7605d1c587a524f6272b97c2f4afc9499c52fc33f11230cf438a",
+        "topics": [
+          "Current guide"
+        ]
+      }
+    ]
+  },
+  "published_app": {
+    "url": "https://spikerecorder.backyardbrains.com/dev/",
+    "version": "4.1.6",
+    "build_number": "1",
+    "commit": "9fd029c30ddde05f345f873e3aa7976345206c1e",
+    "main_dart_js_sha256": "e37ce4a192e61fb28ffa17d979b7d20c01bc0e4ff60e1598a926bf40176ef20a"
+  },
+  "public_app_at_capture": {
+    "version": "4.1.5",
+    "commit": "f1119becd2d84679b358b893edd33d501ece78f9",
+    "url": "https://spikerecorder.backyardbrains.com/app/"
+  },
+  "samples": [
+    {
+      "file": "eeg-alpha.wav",
+      "drive_id": "1Wr-ANhP1Ay0nkk8W-Ms6qdLx10e0KwV5",
+      "original_name": "BYB_Recording_2015-07-26_21.47.25.wav",
+      "folder": "eeg/alpha_wave",
+      "sha256": "2d19e91763c0cbb105293a2272795fc284fb2a68c89264bc9f8ccc4b05bb3127",
+      "channels": 3,
+      "sample_rate_hz": 3333,
+      "duration_seconds": 383.0723072307231
+    },
+    {
+      "file": "neuron-rate.wav",
+      "drive_id": "1_bQJWgKHo-rZTv7jYYsGsoehSguutHe-",
+      "original_name": "BYB_Recording_2022-01-13_13.18.29.wav",
+      "folder": "neurons/rate_coding",
+      "sha256": "70275c938367e3a6aa23a6a57f936439be3c854d9308d2b1d9ba86b02bbf15c3",
+      "channels": 1,
+      "sample_rate_hz": 10000,
+      "duration_seconds": 47.1308
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "captures/2026-12-01-web-4.1.6/01-start.png",
+      "sha256": "48a805f40bea417e5d6cc67b4e6154891f2b9f3f8828a414fb324c50b14ba3ce",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/02-review-recording.png",
+      "sha256": "570e592c42846cf21e997ea8581ed5fbdb02b008c133faa5be46cfa8fc502ca2",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/03-measure.png",
+      "sha256": "6a4f02ea6ac3386b0e5787f8f5d9f54e2f57e2a6ac231dde247184ccc1c8acfb",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/04-detect.png",
+      "sha256": "5eed705afded763dfc358fdad53290757943112b698d6258d73f44a7170cace1",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/05-spectrum.png",
+      "sha256": "68673043650d892de8cb55f58549405b0e263b0e0d4cb61ed308d97a11d78c38",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/06-event-and-save.png",
+      "sha256": "f3586713ddcc2b36dbfc4ebe5bc6d4a1cb93184cf9aa6c977247d3d76f2d0130",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/07-events-analysis.png",
+      "sha256": "a1a4a0ca8d2e18a7835d073ebc6b694e9ab86e9d8a96d82aaede01c598dc07c7",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/08-tablet-web.png",
+      "sha256": "ea51f07f74dad527d3f8d3e10d5fee2d11c880dee5d422ee0fc7c6de5ecb8518",
+      "viewport": [
+        820,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/09-spikerbox-menu.png",
+      "sha256": "c76a2b4ad08301d9f287b55173b9faf030b236ff403bac0d9353bfe10c690229",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "file": "captures/2026-12-01-web-4.1.6/10-channel-types.png",
+      "sha256": "94b0b3c470282e2e5f9895b6f8fd841ab69b2d4792b1a934d72dbb4de6c979e0",
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  ],
+  "publication": {
+    "current_source": "spike-recorder-docs"
+  },
+  "limitations": [
+    "Browser playback captures only; no physical-device recording or native mobile flow was tested.",
+    "WAV files have no physical calibration. Display voltage values are placeholders, not measured biological voltages.",
+    "EEG channels 2 and 3 hidden, channel 1 set to Brain. Event 1 added during capture; original companion events were not imported.",
+    "Latest source/test web captured; public 4.1.5 uses the earlier channel chooser row. No app release performed."
+  ]
+}

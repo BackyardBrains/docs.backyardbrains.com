@@ -16,7 +16,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', type=Path, required=True)
     parser.add_argument('--web-build', type=Path)
-    parser.add_argument('--record', type=Path, default=Path(__file__).parent / 'publication-2026-10-13.json')
+    parser.add_argument('--samples-dir', type=Path, help='Downloaded Drive samples, named as in the record')
+    parser.add_argument('--record', type=Path, default=Path(__file__).parent / 'publication-2026-12-01.json')
     args = parser.parse_args()
     record = json.loads(args.record.read_text())
     changed = []
@@ -32,8 +33,15 @@ def main():
 
     for item in record['reviewed_source']['files']:
         compare(args.source / item['path'], item['sha256'], item['path'] + ' — review: ' + ', '.join(item['topics']))
-    sample = record['sample']
-    compare(args.source / sample['repository_path'], sample['sha256'], 'sample recording')
+    if 'sample' in record:  # Original repository-sample records remain supported.
+        sample = record['sample']
+        compare(args.source / sample['repository_path'], sample['sha256'], 'sample recording')
+    if record.get('samples'):
+        if args.samples_dir:
+            for sample in record['samples']:
+                compare(args.samples_dir / sample['file'], sample['sha256'], 'sample ' + sample['file'])
+        else:
+            print('Drive sample bytes not checked; supply --samples-dir to verify them.')
     for shot in record['screenshots']:
         compare(args.record.parent / shot['file'], shot['sha256'], 'screenshot ' + shot['file'])
     if 'publication' in record:

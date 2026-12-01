@@ -12,7 +12,7 @@ Set up the electrodes and power supply using your [SpikerBox's own guide](/#choo
 ## In the app
 
 1. Connect the SpikerBox and open Spike Recorder.
-2. If the device has not connected automatically, open the **SpikerBox** menu at the upper left and choose **Connect**.
+2. If the device has not connected automatically, use **SpikerBox → Connect** where available. The iOS app does not show this menu item; use the native connection supported by your device.
 3. Select your device if a chooser appears. Allow the requested device access.
 4. Open **Signal**. Check that the trace responds to your experiment.
 5. Open **SpikerBox → Channels** to choose the channels you need before recording.
@@ -21,7 +21,7 @@ The available connection depends on your SpikerBox model and operating system. A
 
 ![The SpikerBox menu expanded, showing Connect, Channels, Events, and Settings.](../images/09-spikerbox-menu.png)
 
-*Choose Connect from the SpikerBox menu to request device access. This is the actual web app before a device is connected.*
+*Choose Connect from the SpikerBox menu to request device access. This web example has a recording open and no device connected. Channels and Events appear only with an open file or connected device; Connect reads Device once connected.*
 
 ## Chromebook and the web app
 
@@ -46,6 +46,6 @@ Once connected, the recording controls follow the same workflow as on a computer
 
 ## Switch from a recording to a live device
 
-Save any edits you want to keep, then choose **SpikerBox → Connect**. Connecting switches the signal source from the file to the device. Opening a file switches the source back and releases the live connection.
+Save any edits you want to keep, then choose **SpikerBox → Connect** where available, or reconnect using the native device workflow. Connecting switches the signal source from the file to the device. Opening a file switches the source back and releases the live connection.
 
 If the connection fails, start with [connection troubleshooting](../troubleshooting/index.md#no-spikerbox-or-no-live-signal).

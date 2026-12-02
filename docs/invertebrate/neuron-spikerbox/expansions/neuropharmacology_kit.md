@@ -67,6 +67,6 @@ Most crickets fully recover after the experiment and can be safely released back
 
 ### Preparing the syringes
 
-For each group, you will need 3 syringes.  One for the nicotine solution, one for the MSG solution, and one for the control solution. Each injection is only 0.01 mL: 1 unit, the smallest mark on the 1 mL insulin syringe. Draw about 0.1 mL (the "10" mark) of each of the 3 solutions into 3 different syringes for each group. After each injection, wait 10 seconds before stimulating the cerci. Mark with writing or colored tape to identify each of the solutions.  
+For each group, you will need 3 syringes.  One for the nicotine solution, one for the MSG solution, and one for the control solution. Each injection is only 0.03 mL: 3 units, three of the smallest marks on the 1 mL insulin syringe. Draw about 0.1 mL (the "10" mark) of each of the 3 solutions into 3 different syringes for each group. After each injection, wait 10 seconds before stimulating the cerci. Mark with writing or colored tape to identify each of the solutions.  
 
 You are now ready to start your experiments!

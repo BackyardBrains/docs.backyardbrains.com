@@ -40,7 +40,7 @@ The Neuropharmacology Kit uses common household products—cigarette tobacco and
 While pure nicotine can be hazardous, the nicotine solution prepared from diluted cigarette tobacco poses minimal risk when handled responsibly. Always supervise students closely during preparation and handling of solutions, and remind them to practice careful hygiene, such as washing hands after experiments.
 
 ### Ethical Treatment of Crickets
-The welfare of the crickets is important and should be respected throughout the experiment. Ensure minimal discomfort by gently cooling the crickets in the freezer for a short, controlled time. Handle them carefully and use only as many crickets as needed to effectively demonstrate the educational concepts.
+The welfare of the crickets is important and should be respected throughout the experiment. Ensure minimal discomfort by anesthetizing each cricket in ice water for 1–2 minutes; longer can harm it. Handle them carefully and use only as many crickets as needed to effectively demonstrate the educational concepts.
 
 Most crickets fully recover after the experiment and can be safely released back into their environment. If crickets do not recover, ensure they are disposed of humanely and respectfully. Engage students in discussions about ethical considerations when using living organisms in scientific experiments, reinforcing the importance of empathy, responsibility, and respectful treatment of animals.
 
@@ -50,7 +50,7 @@ Most crickets fully recover after the experiment and can be safely released back
 
 ### Nicotine Solution (requires overnight soaking)
 
-1. Place the cigarette tobaccointo a 10 mL falcon tube.
+1. Place the cigarette tobacco (0.75 g) into a 10 mL falcon tube.
 2. Fill the tube with saline up to the 10 mL mark.
 3. Shake the tube to mix the saline and tobacco.
 3. Let it soak overnight to extract the nicotine.  
@@ -67,6 +67,6 @@ Most crickets fully recover after the experiment and can be safely released back
 
 ### Preparing the syringes
 
-For each group, you will need 3 syringes.  One for the nicotine solution, one for the MSG solution, and one for the control solution. You do not need to inject too much of these solutions into the cricket (0.03 ml - thats 1/3 of the smallest marker on the syringe). Take about 0.1ml of each 3 solutions into 3 different syringes for each group. Mark with writing or colored tape to identify each of the solutions.  
+For each group, you will need 3 syringes.  One for the nicotine solution, one for the MSG solution, and one for the control solution. Each injection is only 0.03 mL: 3 units, three of the smallest marks on the 1 mL insulin syringe. Draw about 0.1 mL (the "10" mark) of each of the 3 solutions into 3 different syringes for each group. After each injection, wait 10 seconds before stimulating the cerci. Mark with writing or colored tape to identify each of the solutions.  
 
 You are now ready to start your experiments!
